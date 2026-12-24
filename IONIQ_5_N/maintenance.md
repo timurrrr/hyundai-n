@@ -7,19 +7,20 @@ because their databases are out of date. They also fail when I enter the VIN num
 November 2025, https://hyundai.oempartsonline.com/ **has** 5 N in its database, and happily accepts
 my VIN number.
 
-## Brake pads
+## Brakes
 
-Part numbers for brake pads:
+Part numbers for brakes:
 
 Type | Part number
 ---- | -----------
-Front OE | 58101-NIA00
-Rear OE | 58302-NIA00
-
-TODO: Find and document torque specs for the caliper bolts
+Front pads | 58101-NIA00
+Front rotor | 51712-NI100
+Front caliper bolt | 51735-B1100 (torque spec 98–117 N•m, 72.3–86.8 lb•ft)
+Rear pads | 58302-NIA00
+Rear rotors | 58411-NI000
 
 ## Misc
 
 Type | Part number
 ---- | -----------
-Cabin air filter | 97133-L1000
+Cabin air filter | 97133-L1000, KLC79-AC001
